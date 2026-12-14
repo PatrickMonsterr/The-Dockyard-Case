@@ -98,6 +98,5 @@ Run `Zbuduj_Gre.bat`. It packages a Shipping build to `Documents\GRA\Windows\` w
 
 ## Credits
 
-- **Design, Blueprints, UI and custom artwork:** Patryk Budniok
-- **Office environment:** *Detective Office* asset pack from [Fab](https://www.fab.com), used under the Fab license. Because of this license the repository is private and the pack is not redistributable.
+- **Office environment:** *Detective Office* asset pack from [Fab](https://www.fab.com), used under the Fab license.
 - **Fonts used in the UI artwork:** Anton, Crimson Text (SIL OFL) and Latin Modern Mono (GUST Font License).
