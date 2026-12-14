@@ -18,11 +18,12 @@ git config http.postBuffer 524288000
 
 git add .gitattributes
 git add -A
-git commit -m "Sprawa Dockyard - projekt UE 5.8" || echo (brak nowych zmian do commita)
+set "MSG=Add noir main menu, story intro and pause menu; restyle UI; fix stairs; English game title"
+git commit -m "%MSG%" || echo (brak nowych zmian do commita)
 
 git remote get-url origin >nul 2>nul || git remote add origin %REPO%
 echo.
-echo Wysylanie (~3 GB, to moze potrwac). Jesli wyskoczy okno logowania GitHuba - zaloguj sie.
+echo Wysylanie zmian na GitHuba. Jesli wyskoczy okno logowania GitHuba - zaloguj sie.
 git push -u origin main
 if errorlevel 1 (echo [BLAD] Push sie nie udal - sprawdz komunikat wyzej. & pause & exit /b 1)
 echo.

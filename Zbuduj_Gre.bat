@@ -1,7 +1,7 @@
 @echo off
 chcp 65001 >nul
 echo ============================================
-echo   Sprawa Dockyard - budowanie gry (Shipping)
+echo   The Dockyard Case - budowanie gry (Shipping)
 echo   Wynik: C:\Users\patry\Documents\GRA
 echo   To potrwa kilka-kilkanascie minut...
 echo ============================================

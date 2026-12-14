@@ -1,4 +1,4 @@
-# Sprawa Dockyard
+# The Dockyard Case
 
 Escape room w pierwszej osobie zrobiony w **Unreal Engine 5.8** (tylko Blueprinty) jako projekt zaliczeniowy z przedmiotu *Silniki gier*.
 
@@ -15,7 +15,7 @@ Gracz budzi się zamknięty w gabinecie detektywa nad dokami. Ma 10 minut, żeby
 
 ## Najważniejsze elementy
 - `Content/Dockyard/Blueprints` – `BP_EscapeGameMode` (czas, losowy kod, wygrana/przegrana, menu, wstęp), `BP_Hotspot` (interakcje), `BP_CodeItem`, `BP_CupItem` (przedmioty 3D do obracania).
-- `Content/Dockyard/UI` – menu główne, wstęp, notatki, klawiatura sejfu, ekran końcowy.
+- `Content/Dockyard/UI` – menu główne (noir, grafiki w `Textures/Menu`), wstęp, notatki, klawiatura sejfu, ekran końcowy.
 - `Content/FirstPerson/Blueprints/BP_FirstPersonCharacter` – gracz, ekwipunek, podświetlanie, oglądanie przedmiotów.
 - Mapa: `Content/DetectiveOffice/Levels/L_DetectiveOffice`.
 
@@ -24,4 +24,4 @@ Gracz budzi się zamknięty w gabinecie detektywa nad dokami. Ma 10 minut, żeby
 2. Otwórz `PROJEKT_ROOM.uproject` w Unreal Engine 5.8.
 3. Build gry: `Zbuduj_Gre.bat` (wynik w `Documents\GRA`).
 
-Assety otoczenia (Detective Office) pochodzą z Fab i podlegają licencji Fab, dlatego repo jest prywatne.
+Gra po polsku, tytuł po angielsku. Assety otoczenia (Detective Office) pochodzą z Fab i podlegają licencji Fab, dlatego repo jest prywatne.
