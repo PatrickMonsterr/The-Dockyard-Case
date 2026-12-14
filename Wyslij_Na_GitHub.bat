@@ -18,7 +18,7 @@ git config http.postBuffer 524288000
 
 git add .gitattributes
 git add -A
-set "MSG=Add noir main menu, story intro and pause menu; restyle UI; fix stairs; English game title"
+set "MSG=Add README with screenshots; render at 67%% resolution in builds"
 git commit -m "%MSG%" || echo (brak nowych zmian do commita)
 
 git remote get-url origin >nul 2>nul || git remote add origin %REPO%

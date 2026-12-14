@@ -10,3 +10,5 @@
 # Teksty Windowsa
 *.bat text eol=crlf
 *.ini text eol=crlf
+# Zrzuty ekranu do README - zwykly git (nie LFS), zeby GitHub je wyswietlal
+docs/** !filter !diff !merge binary
